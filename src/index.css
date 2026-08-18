@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Sora", "Inter", system-ui, sans-serif;
+
+  --color-ink: #08060b;
+  --color-ink-2: #0f0b16;
+  --color-ink-3: #17111f;
+
+  --color-purple-50: #f6ecfc;
+  --color-purple-100: #ecd8f9;
+  --color-purple-200: #d8adf2;
+  --color-purple-300: #c07eea;
+  --color-purple-400: #a24ddf;
+  --color-purple-500: #821db4;
+  --color-purple-600: #6c169a;
+  --color-purple-700: #55127b;
+  --color-purple-800: #3d0d59;
+  --color-purple-900: #260838;
+
+  --color-gold-50: #fef9ec;
+  --color-gold-100: #fdf0cd;
+  --color-gold-200: #fce29b;
+  --color-gold-300: #fdcf5e;
+  --color-gold-400: #fcbb0e;
+  --color-gold-500: #e5a600;
+  --color-gold-600: #b98300;
+
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-14px); }
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-ink);
+}
+
+body {
+  margin: 0;
+  background: var(--color-ink);
+  color: #fff;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-purple-500);
+  color: #fff;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.marquee-track {
+  animation: marquee 46s linear infinite;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-reverse {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+.ribbon-track {
+  animation: marquee 34s linear infinite;
+}
+.ribbon-track-reverse {
+  animation: marquee-reverse 34s linear infinite;
+}
+
+/* thin scrollbar for a more premium feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-purple-700);
+  border-radius: 999px;
+}
