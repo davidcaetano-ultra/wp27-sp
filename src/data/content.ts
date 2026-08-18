@@ -35,7 +35,7 @@ export type CheckoutTier = keyof typeof CHECKOUT_FORMS;
 // (o form embedado sozinho não aciona essa automação, precisa desse POST
 // separado — ver memória "feedback-workshop-checkout-webhook-process").
 export const CHECKOUT_WEBHOOK_URL =
-  "https://services.leadconnectorhq.com/hooks/gUcFh6gZk0tVEUqHHCcl/webhook-trigger/47PMjXSylU7p2KQijFZl";
+  "https://services.leadconnectorhq.com/hooks/gUcFh6gZk0tVEUqHHCcl/webhook-trigger/jAdxBedgoK20wLOUX2SZ";
 
 export const WHATSAPP_URL =
   "https://api.whatsapp.com/send/?phone=556196615454&text=Preciso%20de%20ajuda%20sobre%20o%20WORKSHOP%20PRESENCIAL%20AG%C3%8ANCIA%20ENXUTA";
