@@ -42,6 +42,8 @@ export function Experts() {
               src="/assets/rodrigo-solo.webp"
               alt="Rodrigo Bindes"
               loading="lazy"
+              width={900}
+              height={1102}
               className="order-1 w-full max-w-[400px] rounded-2xl object-cover lg:order-2"
             />
           </div>
@@ -54,6 +56,8 @@ export function Experts() {
               src="/assets/gui-solo.webp"
               alt="Gui Cardoso"
               loading="lazy"
+              width={900}
+              height={1102}
               className="w-full max-w-[400px] rounded-2xl object-cover"
             />
             <div className="max-w-sm text-center lg:text-left">

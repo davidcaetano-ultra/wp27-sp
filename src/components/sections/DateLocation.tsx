@@ -29,6 +29,8 @@ export function DateLocation() {
                 src="/assets/local-evento.webp"
                 alt={EVENT.venueName}
                 loading="lazy"
+                width={1600}
+                height={899}
                 className="w-full scale-105 object-cover contrast-[1.12] brightness-[1.03]"
               />
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_55%,_rgba(0,0,0,0.38)_100%)]" />
