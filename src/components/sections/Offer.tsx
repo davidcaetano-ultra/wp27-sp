@@ -154,9 +154,9 @@ export function Offer() {
             tier="promocional"
             theme="white"
             label="Ingresso Standard"
-            originalPrice="R$ 497,00"
-            installmentCount="9x"
-            installmentPrice="R$ 8,72"
+            originalPrice="R$ 197,00"
+            installmentCount="12x"
+            installmentPrice="R$ 6,85"
             vistaPrice="R$ 67"
             delay={0}
           />
@@ -164,7 +164,7 @@ export function Offer() {
             tier="vip"
             theme="gold"
             label="Ingresso VIP"
-            originalPrice="R$ 997,00"
+            originalPrice="R$ 697,00"
             installmentCount="12x"
             installmentPrice="R$ 40,58"
             vistaPrice="R$ 397"
